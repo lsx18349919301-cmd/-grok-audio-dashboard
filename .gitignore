@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+models/
+data/
+annotations/
+*.m4a
+*.mp3
+*.wav
+venv/
+.env
+.streamlit/
